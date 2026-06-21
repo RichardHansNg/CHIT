@@ -1,0 +1,27 @@
+{
+  "name": "chit",
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.28.0",
+  "dependencies": {
+    "next": "16.2.2",
+    "react": "19.2.3",
+    "react-dom": "19.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.2",
+    "@types/react-dom": "^19.2.2",
+    "eslint": "^9.0.0",
+    "eslint-config-next": "16.2.2",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "data:generate": "node scripts/generate-legal-data.mjs",
+    "dev": "pnpm data:generate && next dev",
+    "build": "pnpm data:generate && next build",
+    "start": "next start",
+    "icons:pwa": "node scripts/generate-pwa-icons.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit"
+  },
+  "private": true
+}
